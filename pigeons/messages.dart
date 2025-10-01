@@ -6,31 +6,31 @@ import 'package:pigeon/pigeon.dart';
 
 class TextureMessage {
   final int textureId;
-  TextureMessage({required this.textureId});
+  TextureMessage(this.textureId);
 }
 
 class LoopingMessage {
   final int textureId;
   final bool isLooping;
-  LoopingMessage({required this.textureId, required this.isLooping});
+  LoopingMessage(this.textureId, this.isLooping);
 }
 
 class VolumeMessage {
   final int textureId;
   final double volume;
-  VolumeMessage({required this.textureId, required this.volume});
+  VolumeMessage(this.textureId,this.volume);
 }
 
 class PlaybackSpeedMessage {
   final int textureId;
   final double speed;
-  PlaybackSpeedMessage({required this.textureId, required this.speed});
+  PlaybackSpeedMessage(this.textureId, this.speed);
 }
 
 class PositionMessage {
   final int textureId;
   final int position;
-  PositionMessage({required this.textureId, required this.position});
+  PositionMessage(this.textureId, this.position);
 }
 
 class CreateMessage {
@@ -40,13 +40,13 @@ class CreateMessage {
   final String? formatHint;
   final Map<String?, String?>? httpHeaders;
 
-  CreateMessage({
+  CreateMessage(
     this.asset,
     this.uri,
     this.packageName,
     this.formatHint,
     this.httpHeaders,
-  });
+  );
 }
 
 class MixWithOthersMessage {
