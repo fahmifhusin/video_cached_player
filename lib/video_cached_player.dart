@@ -172,6 +172,7 @@ class CachedVideoPlayerValue extends VideoPlayerValue {
     double? playbackSpeed,
     int? rotationCorrection,
     String? errorDescription = _defaultErrorDescription,
+    bool? isCompleted,
   }) {
     return CachedVideoPlayerValue(
       duration: duration ?? this.duration,
