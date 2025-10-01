@@ -2,44 +2,56 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-// @dart = 2.9
-
-import 'package:pigeon/pigeon_lib.dart';
+import 'package:pigeon/pigeon.dart';
 
 class TextureMessage {
-  int textureId;
+  final int textureId;
+  TextureMessage({required this.textureId});
 }
 
 class LoopingMessage {
-  int textureId;
-  bool isLooping;
+  final int textureId;
+  final bool isLooping;
+  LoopingMessage({required this.textureId, required this.isLooping});
 }
 
 class VolumeMessage {
-  int textureId;
-  double volume;
+  final int textureId;
+  final double volume;
+  VolumeMessage({required this.textureId, required this.volume});
 }
 
 class PlaybackSpeedMessage {
-  int textureId;
-  double speed;
+  final int textureId;
+  final double speed;
+  PlaybackSpeedMessage({required this.textureId, required this.speed});
 }
 
 class PositionMessage {
-  int textureId;
-  int position;
+  final int textureId;
+  final int position;
+  PositionMessage({required this.textureId, required this.position});
 }
 
 class CreateMessage {
-  String asset;
-  String uri;
-  String packageName;
-  String formatHint;
-  Map<String, String> httpHeaders;
+  final String? asset;
+  final String? uri;
+  final String? packageName;
+  final String? formatHint;
+  final Map<String?, String?>? httpHeaders;
+
+  CreateMessage({
+    this.asset,
+    this.uri,
+    this.packageName,
+    this.formatHint,
+    this.httpHeaders,
+  });
 }
 
 class MixWithOthersMessage {
-  bool mixWithOthers;
+  final bool mixWithOthers;
+  MixWithOthersMessage({required this.mixWithOthers});
 }
 
 @HostApi(dartHostTestHandler: 'TestHostVideoPlayerApi')
